@@ -1,5 +1,10 @@
 /* =========================================================
    GS26 – DỮ LIỆU TIẾT MỤC
+   ---------------------------------------------------------
+   Cách cập nhật: dán link YouTube vào trường `youtubeUrl`
+   Ví dụ:  youtubeUrl: "https://youtu.be/abcXYZ123",
+   Để trống ""  => trang sẽ báo "Video đang được cập nhật".
+   ========================================================= */
 
 
 window.GS26_CONFIG = {
