@@ -114,6 +114,30 @@
     if (c) toast("Video đang được cập nhật. Mời quý vị quay lại sau!");
   });
 
+  /* ---------------- Origin Video ---------------- */
+  (function setupOrigin() {
+    var ov = CONFIG.originVideo;
+    var link = document.getElementById("originLink");
+    if (!ov || !link) return;
+    var titleEl = document.getElementById("origin-title");
+    var descEl = document.getElementById("originDesc");
+    if (titleEl && ov.title) titleEl.textContent = ov.title;
+    if (descEl && ov.description) descEl.textContent = ov.description;
+    var url = validUrl(ov.youtubeUrl);
+    if (url) {
+      link.href = url;
+    } else {
+      link.removeAttribute("target");
+      link.removeAttribute("rel");
+      link.href = "#nguon-goc";
+      link.classList.add("is-pending");
+      link.addEventListener("click", function (e) {
+        e.preventDefault();
+        toast("Video đang được cập nhật. Mời quý vị quay lại sau!");
+      });
+    }
+  })();
+
   /* ---------------- PDF ---------------- */
   (function setupPdf() {
     var pdf = CONFIG.programPdf;

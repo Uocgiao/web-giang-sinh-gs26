@@ -6,8 +6,13 @@
    Để trống ""  => trang sẽ báo "Video đang được cập nhật".
    ========================================================= */
 
-
 window.GS26_CONFIG = {
+  // Video Nguồn gốc Ngày Lễ Giáng Sinh (hiển thị ngay dưới phần mở đầu)
+  originVideo: {
+    title: "Nguồn Gốc Ngày Lễ Giáng Sinh",
+    description: "Cùng tìm hiểu nguồn gốc, lịch sử và ý nghĩa thiêng liêng của ngày Lễ Giáng Sinh.",
+    youtubeUrl: "https://youtu.be/MUqQuNW_2_A"
+  },
   // Đường dẫn file PDF chương trình (thay file trong thư mục assets nếu cần)
   programPdf: "assets/chuong-trinh-GS26.pdf",
   programPdfName: "Chuong-trinh-Dien-nguyen-Giang-Sinh-2026-GX-Trung-Nghia.pdf"
