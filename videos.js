@@ -67,7 +67,7 @@ window.GS26_VIDEOS = [
     order: 2,
     title: "Chương 3",
     description: "Tháp Babel giữa thời đại mới – công nghệ, quyền lực, tiền bạc: Thiên Chúa ở đâu trong dự phóng của con người?",
-    youtubeUrl: "https://youtu.be/ubt51uD11es"
+    youtubeUrl: "https://youtu.be/BHjc5uYnBVM"
   },
   {
     id: "dn-03",
@@ -75,7 +75,7 @@ window.GS26_VIDEOS = [
     order: 3,
     title: "Chương 4",
     description: "Hệ lụy của sự rạn nứt tương quan – thế giới hỗn loạn và Tháp Babel sụp đổ.",
-    youtubeUrl: "https://youtu.be/DAV38YsQCC4"
+    youtubeUrl: "https://youtu.be/u_fASgxbOqc"
   },
   {
     id: "dn-04",
