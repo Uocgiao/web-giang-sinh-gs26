@@ -45,6 +45,15 @@ window.GS26_VIDEOS = [
 
   /* ---------- PHẦN II. DIỄN NGUYỆN ---------- */
   {
+    id: "dn-full",
+    part: "dien-nguyen",
+    order: 0,
+    featured: true,
+    title: "Full Video – Phần II. Diễn nguyện",
+    description: "Xem liền mạch trọn vẹn 7 chương đêm Diễn nguyện Giáng Sinh 2026.",
+    youtubeUrl: "https://youtu.be/CbpB39IsGg0"
+  },
+  {
     id: "dn-01",
     part: "dien-nguyen",
     order: 1,

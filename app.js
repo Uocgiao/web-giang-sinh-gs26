@@ -78,8 +78,12 @@
     var part = getPart(v.part);
     var url = validUrl(v.youtubeUrl);
     var num = (v.order < 10 ? "0" : "") + v.order;
+    var topLeft = v.featured
+      ? '<span class="card__badge">✦ Full Video</span>'
+      : '<span class="card__num">' + num + "</span>";
+    var cls = "card" + (v.featured ? " card--featured" : "");
     var inner =
-      '<div class="card__top"><span class="card__num">' + num + '</span>' +
+      '<div class="card__top">' + topLeft +
       '<span class="card__part">Phần ' + esc(part.roman) + " · " + esc(part.name) + "</span></div>" +
       '<h3 class="card__title">' + esc(v.title) + "</h3>" +
       '<p class="card__desc">' + esc(v.description) + "</p>" +
@@ -87,10 +91,10 @@
       (url ? "Xem trên YouTube" : "Video đang được cập nhật") + "</span>";
 
     if (url) {
-      return '<a class="card" style="--i:' + i + '" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" ' +
+      return '<a class="' + cls + '" style="--i:' + i + '" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer" ' +
         'aria-label="Xem video ' + esc(v.title) + ' trên YouTube">' + inner + "</a>";
     }
-    return '<button type="button" class="card is-pending" style="--i:' + i + '" data-pending="1" ' +
+    return '<button type="button" class="' + cls + ' is-pending" style="--i:' + i + '" data-pending="1" ' +
       'aria-label="' + esc(v.title) + ' – video đang được cập nhật">' + inner + "</button>";
   }
 
